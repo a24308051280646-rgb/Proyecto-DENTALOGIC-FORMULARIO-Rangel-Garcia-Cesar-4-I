@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> DENTALOGIC </title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-width: max-content;
+  background-color: rgb(55, 55, 53);
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  background-color: rgb(55, 55, 53);
+  padding: 20px 40px;
+  display: flex;
+  align-items: center; 
+  width: 100%;
+}
+
+header img {
+  width: 200px;        
+  height: auto;
+  margin-right: auto;  
+}
+
+header h2 {
+  font-size: 85px;
+  font-family: 'Brush Script MT', sans-serif;
+  color: rgb(139, 205, 202);
+  margin: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+nav {
+  float: left;
+  width: 10%;
+  min-height: 100vh;
+  background-color: rgb(55, 55, 53);
+  font-family: 'Brush Script MT', sans-serif;
+  font-size: 50px;
+  color: white;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  margin-bottom: 20px;
+}
+
+nav ul li a {
+  text-decoration: none; 
+  color: #ffffff;
+}
+
+article {
+  float: left;
+  padding: 10px;
+  width: 90%;
+  background-color: rgb(92, 17, 4); /* ¡Cambiado por tu nuevo color guinda! */
+  min-height: 100vh;
+  font-size: 14px;
+}
+
+article h1 {
+  font-size: 32px;
+  margin-top: 0;
+  color: white;
+  text-align: left;
+}
+
+.contenedor-tabla {
+  width: 100%;
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: rgb(100, 20, 40); 
+}
+
+th {
+  background-color: rgb(55, 55, 53);
+  color: white;
+  font-weight: bold;
+  text-align: left;
+  padding: 10px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+td {
+  color: #ffffff;
+  padding: 10px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+tbody tr:nth-child(odd) {
+  background-color: rgb(100, 20, 40); 
+}
+
+.contenedor-boton {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  padding-left: 5px;
+}
+
+.btn-registrar {
+  background-color: #38070e; 
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 35px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.btn-registrar:hover {
+  background-color: #59101a; 
+}
+
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+footer {
+  background-color: rgb(55, 55, 53);
+  padding: 20px;
+  text-align: center;
+  font-family: 'Brush Script MT', sans-serif;
+  font-size: 30px;
+  color: white;
+  clear: both;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+@media (max-width: 800px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>DENTALOGIC</h2>
+  <img src="dentis.png" alt="" width="500">
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Pacientes.html">Pacientes</a></li>
+      <li><a href="Seguimiento y Administracion.html">Seguimiento y Administracion.</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h1>Registro Completo de Pacientes - Dentalogic</h1>
+    
+    <div class="contenedor-tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre Completo</th>
+                    <th>F. Nacimiento</th>
+                    <th>Género</th>
+                    <th>Dirección</th>
+                    <th>Teléfono</th>
+                    <th>Correo Electrónico</th>
+                    <th>Tipo Sangre</th>
+                    <th>Alergias</th>
+                    <th>Enf. Crónicas</th>
+                    <th>Medicamentos Actuales</th>
+                    <th>Antecedentes Fam.</th>
+                    <th>Odontograma</th>
+                    <th>Motivo Consulta</th>
+                    <th>Diagnóstico</th>
+                    <th>Tratamiento</th>
+                    <th>F. Última Visita</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Juan Carlos Perez Lopez</td>
+                    <td>12/05/1985</td>
+                    <td>H</td>
+                    <td>Av. Reforma 123</td>
+                    <td>656-555-0123</td>
+                    <td>JCarlos@gmail.com</td>
+                    <td>O+</td>
+                    <td>Polvo</td>
+                    <td>Ninguna</td>
+                    <td>Ninguno</td>
+                    <td>Diabetes</td>
+                    <td>Initial completo</td>
+                    <td>Dolor agudo</td>
+                    <td>Caries profundas</td>
+                    <td>Endodonci</td>
+                    <td>10/01/26</td>
+                </tr>
+                <tr>
+                    <td>Maria Elena Garcia Ruiz</td>
+                    <td>22/10/1992</td>
+                    <td>M</td>
+                    <td>Calle Lune 45</td>
+                    <td>656-142-0438</td>
+                    <td>ElenaGarcia@hotmail.com</td>
+                    <td>A-</td>
+                    <td>Penicilina</td>
+                    <td>Hipertension</td>
+                    <td>Losartan</td>
+                    <td>Hipertension</td>
+                    <td>2 Ausencias</td>
+                    <td>Limpieza anual</td>
+                    <td>Gingivitis Leve</td>
+                    <td>Profiluxis</td>
+                    <td>05/02/26</td>
+                </tr>
+                <tr>
+                    <td>Ricardo Soto Chavira</td>
+                    <td>03/01/1978</td>
+                    <td>H</td>
+                    <td>Blv. De la Paz</td>
+                    <td>656-555-8989</td>
+                    <td>Ricardr0@gmail.com</td>
+                    <td>A-</td>
+                    <td>Mariscos</td>
+                    <td>Problemas Cardiacos</td>
+                    <td>Multivitaminico</td>
+                    <td>Caries Frecuentes</td>
+                    <td>Sanos</td>
+                    <td>Estetica</td>
+                    <td>Manchas Dentales</td>
+                    <td>Blanqueamiento</td>
+                    <td>20/01/26</td>
+                </tr>
+                <tr>
+                    <td>Ana Sofia Torres</td>
+                    <td>15/07/2008</td>
+                    <td>M</td>
+                    <td>Privada Robles 12</td>
+                    <td>656-555-2233</td>
+                    <td>Anitast@hotmail.com</td>
+                    <td>A+</td>
+                    <td>Ninguna</td>
+                    <td>Diabetes</td>
+                    <td>Ninguno</td>
+                    <td>Diabetes</td>
+                    <td>Pediatrico</td>
+                    <td>Revision</td>
+                    <td>Salud Optima</td>
+                    <td>Aplicacion Fluor</td>
+                    <td>11/02/26</td>
+                </tr>
+                <tr>
+                    <td>Luis Fernando Alba</td>
+                    <td>30/11/1998</td>
+                    <td>H</td>
+                    <td>Av. Central 890</td>
+                    <td>656-700-6758</td>
+                    <td>Fernandito@gmail.com</td>
+                    <td>O-</td>
+                    <td>Ninguna</td>
+                    <td>Ninguna</td>
+                    <td>Aspirina</td>
+                    <td>problemas Cardiacos</td>
+                    <td>Protesis Parcial</td>
+                    <td>Ajuste de Protesis</td>
+                    <td>Desajuste Protesico</td>
+                    <td>Reajuste de Protesis</td>
+                    <td>02/02/26</td>
+                </tr>
+                <tr>
+                    <td>Claudia Ivette Mendez</td>
+                    <td>25/04/1995</td>
+                    <td>M</td>
+                    <td>Calle del sol 33</td>
+                    <td>656-109-5525</td>
+                    <td>Ivette95@hotmail.com</td>
+                    <td>A+</td>
+                    <td>Nueces</td>
+                    <td>Diabetes</td>
+                    <td>Anticonceptivos</td>
+                    <td>Diabetes</td>
+                    <td>Maluclusion</td>
+                    <td>Ortodincia</td>
+                    <td>Apiñamiento</td>
+                    <td>Colocamiento de Brackets</td>
+                    <td>15/12/25</td>
+                </tr>
+                <tr>
+                    <td>Jorge Alberto Rios</td>
+                    <td>18/09/1982</td>
+                    <td>H</td>
+                    <td>Paseo de las aves 5</td>
+                    <td>656-555-0990</td>
+                    <td>RiosAlberto@gmail.com</td>
+                    <td>O+</td>
+                    <td>Latex</td>
+                    <td>Hipertension</td>
+                    <td>Nninguno</td>
+                    <td>Ninguna</td>
+                    <td>3 Alteraciones</td>
+                    <td>Sensibilidad</td>
+                    <td>Resina filtrada</td>
+                    <td>Cambio de resina</td>
+                    <td>25/01/26</td>
+                </tr>
+                <tr>
+                    <td>Miguel Angel Castro</td>
+                    <td>14/06/1997</td>
+                    <td>H</td>
+                    <td>Av. insurgentes</td>
+                    <td>656-784-8877</td>
+                    <td>MiguelAngel@hotmail.com</td>
+                    <td>A+</td>
+                    <td>Ninguna</td>
+                    <td>Ninguna</td>
+                    <td>Acido Folico</td>
+                    <td>Ninguno</td>
+                    <td>1 Puente</td>
+                    <td>Sangre en Encias</td>
+                    <td>Perodo duntitis</td>
+                    <td>Raspado</td>
+                    <td>12/01/26</td>
+                </tr>
+                <tr>
+                    <td>Elena Victoria Salazar</td>
+                    <td>21/08/2003</td>
+                    <td>M</td>
+                    <td>Calle Esmeralda 10</td>
+                    <td>656-15-5566</td>
+                    <td>VictoriaMagistral@gmail.com</td>
+                    <td>O+</td>
+                    <td>Acaros</td>
+                    <td>Ninguna</td>
+                    <td>Insulina</td>
+                    <td>Diabetes</td>
+                    <td>Sano</td>
+                    <td>Estetica</td>
+                    <td>Encias Inflamadas</td>
+                    <td>Limpieza Profunda</td>
+                    <td>01/02/26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="contenedor-boton">
+        <a href="cues.html" class="btn-registrar">Registrar</a>
+    </div>
+
+  </article>
+</section>
+
+<footer>
+  <p>Cesar Rangel Garcia</p>
+  <p>4ºI Garcia</p>
+  <p>Programacion</p>
+  <p>24308051280646</p>
+</footer>
+
+</body>
+</html>

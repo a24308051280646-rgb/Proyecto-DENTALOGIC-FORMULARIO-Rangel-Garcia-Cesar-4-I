@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> DENTALOGIC </title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-width: max-content;
+    background-color: rgb(55, 55, 53);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: rgb(55, 55, 53);
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+header img {
+    width: 200px;
+    height: auto;
+    margin-right: auto;
+}
+
+header h2 {
+    font-size: 85px;
+    font-family: 'Brush Script MT', sans-serif;
+    color: rgb(139, 205, 202);
+    margin: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav {
+    float: left;
+    width: 25%;
+    min-height: 100vh;
+    background-color: rgb(55, 55, 53);
+    font-family: 'Brush Script MT', sans-serif;
+    font-size: 50px;
+    color: white;
+    padding: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin-bottom: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+article {
+    float: left;
+    padding: 10px;
+    width: 75%;
+    background-color: rgb(33, 115, 70);
+    min-height: 100vh;
+    height: auto;
+}
+
+article h1 {
+    font-size: 32px;
+    margin-top: 0;
+    color: white;
+}
+
+.contenedor-tabla {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgb(20, 90, 50); 
+}
+
+th {
+    background-color: rgb(55, 55, 53);
+    color: white;
+    font-weight: bold;
+    text-align: left;
+    padding: 10px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+td {
+    color: #ffffff;
+    padding: 10px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+tbody tr:nth-child(odd) {
+    background-color: transparent;
+}
+
+.contenedor-boton {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.btn-registrar {
+    background-color: rgb(29, 53, 65);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.btn-registrar:hover {
+    background-color: rgb(39, 71, 87);
+}
+
+section::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+footer {
+    background-color: rgb(55, 55, 53);
+    padding: 20px;
+    text-align: center;
+    font-family: 'Brush Script MT', sans-serif;
+    font-size: 30px;
+    color: white;
+    clear: both;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 600px) {
+    nav, article {
+        width: 100%;
+        height: auto;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h2>DENTALOGIC</h2>
+    <img src="dentis.png" alt="" width="200">
+</header>
+
+<section>
+    <nav>
+        <ul>     
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Pacientes.html">Pacientes</a></li>
+            <li><a href="Seguimiento y Administracion.html">Seguimiento y Administracion.</a></li>
+        </ul>
+    </nav>
+
+    <article>
+        <h1>Seguimiento y Administracion - Dentalogic</h1>
+        <div class="contenedor-tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre del Paciente</th>
+                        <th>Fecha</th>
+                        <th>Presupuesto Total</th>
+                        <th>Abonado</th>
+                        <th>Estudio/Radiografía</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan Carlos Perez Lopez</td>
+                        <td>10/03/26</td>
+                        <td>$12,000</td>
+                        <td>$5,000</td>
+                        <td>RxAletadeMordida</td>
+                    </tr>
+                    <tr>
+                        <td>Maria Elena Garcia Ruiz</td>
+                        <td>05/03/26</td>
+                        <td>$1,500</td>
+                        <td>$1,500</td>
+                        <td>FotosIntraorales</td>
+                    </tr>
+                    <tr>
+                        <td>Ricardo Soto Chavira</td>
+                        <td>27/02/26</td>
+                        <td>$20,000</td>
+                        <td>$5,000</td>
+                        <td>N/A</td>
+                    </tr>
+                    <tr>
+                        <td>Ana Sofia Torres</td>
+                        <td>11/05/26</td>
+                        <td>$2,200</td>
+                        <td>$2,000</td>
+                        <td>Panorámica</td>
+                    </tr>
+                    <tr>
+                        <td>Luis Fernando Alba</td>
+                        <td>15/02/26</td>
+                        <td>$4,500</td>
+                        <td>$4,000</td>
+                        <td>N/A</td>
+                    </tr>
+                    <tr>
+                        <td>Claudia Ivette Mendez</td>
+                        <td>15/02/26</td>
+                        <td>$12,000</td>
+                        <td>$5,000</td>
+                        <td>Panorámica(11/02)</td>
+                    </tr>
+                    <tr>
+                        <td>Jorge Alberto Rios</td>
+                        <td>01/03/26</td>
+                        <td>$3,000</td>
+                        <td>$2,000</td>
+                        <td>RxTercerMolar</td>
+                    </tr>
+                    <tr>
+                        <td>Beatriz Adriana Lara</td>
+                        <td>15/02/26</td>
+                        <td>$1,800</td>
+                        <td>$1,000</td>
+                        <td>N/A</td>
+                    </tr>
+                    <tr>
+                        <td>Elena Victoria Salazar</td>
+                        <td>01/05/26</td>
+                        <td>$950</td>
+                        <td>$950</td>
+                        <td>N/A</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="contenedor-boton">
+            <a href="cues2.html" class="btn-registrar">Registrar 2</a>
+        </div>
+    </article>
+</section>
+
+<footer>
+    <p>Cesar Rangel Garcia</p>
+    <p>4ºI Garcia</p>
+    <p>Programacion</p>
+    <p>24308051280646</p>
+</footer>
+
+</body>
+</html>

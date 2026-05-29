@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://github.com/MorielCesar964/Proyecto-DENTALOGIC-4-I" rel="stylesheet">
+    <link href="https://morielcesar964.github.io/Proyecto-DENTALOGIC-4-I/pacientes.html" rel="stylesheet">
+    <title>Alta de Pacientes</title>
+</head>
+<body>
+
+<header>
+    <h1>Alta de Pacientes - DENTALOGIC</h1>
+    <img width="250" align="center" src="dentiss.png">
+    <p> Rellene los datos solicitados para darle de alta en el sistema. Gracias por venir 👨🏿‍🐰‍👨🏾 </p>
+</header>
+
+<main>
+    <form class="form-container">
+        <div class="form-group">
+            <label>Nombre completo:</label>
+            <input type="text" name="Nombre" required>
+        </div>
+        
+        <div class="form-group">
+            <label>F.Nacimiento:</label>
+            <input type="text" name="Edad" placeholder="Ej: 10/10/2000" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Genero:</label>
+            <input type="text" name="sexo" placeholder="Ej: Femenino" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Telefono:</label>
+            <input type="number" name="No.Telefono" placeholder="Ej: 656776787" required>
+        </div>
+   
+        <div class="form-group">
+            <label>Correo Electronico:</label>
+            <input type="text" name="Correo" placeholder="Ej: juanitopro@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label>Tipo de sangre:</label>
+            <input type="text" name="O+" required>
+        </div>
+
+        <div class="form-group">
+            <label>Alergias:</label>
+            <input type="text" name="Diagnostico" placeholder="Ej: Polvo" required>
+        </div>
+
+        <div class="form-group">
+            <label>Enf.Cronicas:</label>
+            <input type="text" name="Tratamiento" placeholder="Ej: Hipertension" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Medicamentos Actuales:</label>
+            <input type="text" name="Material" placeholder="Ej: Aspirina" required>
+        </div>
+
+        <div class="form-group">
+            <label>Antecedentes Fam.:</label>
+            <input type="text" name="RFC" placeholder="Ej: Diabetes" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Odontograma:</label>
+            <input type="text" name="Aseguradora" placeholder="Ej: Inicial completo" required>
+        </div>
+
+        <div class="form-group">
+            <label>Motivo de Consulta:</label>
+            <input type="text" name="Aseguradora" placeholder="Ej: Dolor agudo" required>
+        </div>
+
+        <div class="form-group">
+            <label>Diagnostico:</label>
+            <input type="text" name="Aseguradora" placeholder="Ej: Caries profundas" required>
+        </div>
+
+        <div class="form-group">
+            <label>Tratamiento:</label>
+            <input type="text" name="Aseguradora" placeholder="Ej: Blanqueamiento" required>
+        </div>
+
+        <div class="form-group">
+            <label>F. Ultima Visita:</label>
+            <input type="text" name="Aseguradora" placeholder="Ej: 10/01/26" required>
+        </div>
+
+        <button type="submit" class="btn-submit">Dar de alta al Paciente</button>
+    </form>
+
+    <a href="index.html" class="btn-back"> Volver al Inicio</a>
+</main>
+
+<footer>
+    <p>Rangel Garcia Cesar - Programación</p>
+    <p>24308051280646 - 4-I</p>
+</footer>
+
+</body>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Poppins", sans-serif;
+        background-color: #000000;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    header {
+        background-color: #4A0E17;
+        width: 100%;
+        padding: 20px 0;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+        color: #ffffff;
+        font-family: 'Jua', sans-serif;
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    header p {
+        color: #e0d0d2;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 40px 20px;
+        flex: 1;
+    }
+
+    .form-container {
+        max-width: 500px;
+        width: 100%;
+        background: white;
+        padding: 35px;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(74, 14, 23, 0.2);
+        border-top: 6px solid #63131E;
+    }
+
+    .form-group {
+        margin-bottom: 22px;
+    }
+   
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #4A0E17;
+        font-size: 14px;
+    }
+   
+    input[type="text"], input[type="number"], input[type="date"] {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #4A0E17;
+        border-radius: 6px;
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        background-color: #fdfbfc;
+        color: #333;
+        transition: all 0.3s ease;
+    }
+
+    input:focus {
+        outline: none;
+        border-color: #63131E;
+        box-shadow: 0 0 5px #63131E;
+    }
+
+    .btn-submit {
+        background-color: #4A0E17;
+        color: white;
+        border: none;
+        padding: 14px 15px;
+        width: 100%;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        font-family: "Poppins", sans-serif;
+        margin-top: 10px;
+    }
+
+    .btn-submit:hover {
+        background-color: #63131E;
+    }
+
+    .btn-back {
+        display: inline-block;
+        text-align: center;
+        margin-top: 25px;
+        color: #63131E;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+    .btn-back:hover {
+        color: #8C2331;
+    }
+
+    footer {
+        width: 100%;
+        background-color: #f5eff0;
+        padding: 15px 0;
+        text-align: center;
+        font-size: 13px;
+        color: #786a6c;
+    }
+
+    footer p {
+        margin: 4px 0;
+        font-family: 'Poppins', sans-serif;
+    }
+</style>
+</html>
